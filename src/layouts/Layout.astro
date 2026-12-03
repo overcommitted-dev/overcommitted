@@ -151,7 +151,7 @@ const keywords = [
           '@type': 'Person',
           name: host.name,
           description: host.bio,
-          image: host.img,
+          image: new URL(host.img, Astro.site).href,
           url: host.website || host.github,
           sameAs: [host.github, host.bluesky, host.website].filter(Boolean)
         })),
