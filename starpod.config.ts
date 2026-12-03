@@ -15,7 +15,7 @@ export default defineStarpodConfig({
     {
       name: 'Brittany Ellich',
       bio: 'Brittany is a software engineer at GitHub working on the billing team, where she champions accessibility, documentation, and engineering mentorship programs. As a career changer who\'s been in tech for several years, she\'s passionate about building authentic engineering communities and helping developers navigate the real challenges of technical debt, career sustainability, and work-life balance.',
-      img: 'https://github.com/brittanyellich.png',
+      img: '/images/brittanyellich.jpeg',
       github: 'https://github.com/brittanyellich',
       bluesky: 'https://bsky.app/profile/brittanyellich.com',
       website: 'https://brittanyellich.com',
